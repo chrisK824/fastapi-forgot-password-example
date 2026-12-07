@@ -5,4 +5,4 @@ python-jose==3.5.0
 python-dotenv==1.2.4
 fastapi-mail==1.6.8
 attrs==26.1.0
-bcrypt==5.0.0
+bcrypt==5.1.0
